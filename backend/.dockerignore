@@ -1,0 +1,6 @@
+main
+xiangqi.db
+vendor/
+.git/
+.idea/
+.vscode/
